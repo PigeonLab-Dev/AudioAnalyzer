@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="AudioAnalyzer.vcxproj" Id="b20acaa3-8514-4f7e-aa64-c6208dc6da1d" />
+</Solution>

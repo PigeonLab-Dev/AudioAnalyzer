@@ -1,0 +1,3 @@
+[submodule "src/thirdparty/aubio"]
+	path = src/thirdparty/aubio
+	url = https://github.com/aubio/aubio.git
